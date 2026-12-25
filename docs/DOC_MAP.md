@@ -61,5 +61,6 @@
 | `horosa-skill/contracts/third_party_facts.json` | 第三方事实账本（来源 URL + 核实日期） | 任何第三方事实变化；每 120 天复核 | `check_third_party_facts`、`docs-currency.yml` |
 | `vendor/README.md` | vendor 目录说明 | 镜像子树增删 | `check_links` |
 | `CONTRIBUTING.md` / `SECURITY.md` / `SUPPORT.md` / `CODE_OF_CONDUCT.md` | 社区元文档 | 流程 / 联系方式变化 | `check_links` |
+| `XUANSHU_REVISION.md` | `xuanshu-v057-hardening` 分支改动摘要与 AGPL-3.0-only §13 合规记录 | 分支契约加固或基准版本变化 | `check_doc_map`、`check_links` |
 | `CHANGELOG.md`（gitignored 本地件） | Keep-a-Changelog 台账 | 每次行为变化（协议 v3 第 3 条） | 人工（不进仓，故无 CI 守卫） |
 | `.claude/skills/horosa-dev/SKILL.md`（本地、不随仓分发） | 维护者操作 skill | runbook 变化 | 人工（随 OPERATIONS） |
